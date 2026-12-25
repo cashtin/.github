@@ -1,2 +1,0 @@
-# .github
-Cashtin on GitHub
